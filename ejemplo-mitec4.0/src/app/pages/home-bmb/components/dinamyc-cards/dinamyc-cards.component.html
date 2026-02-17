@@ -1,0 +1,17 @@
+<bmb-home-card [icon]="services().icon" bgIconAppearance="blue-primary" [title]="services().title" [dataLocalNav]="[]"
+    [actionHeaders]="[]" [showRightButton]="true" [isMobile]="false"
+    [style.view-transition-name]="'expandCardServices_workatec'">
+
+    <section bmbLayout gapSize="s" margin="none" [dynamicCols]='true' justify="spaceBetween" alignItems="start" style="height: 135px;">
+
+        @for (service of favoriteServices() | slice: 0:5; track $index) {
+
+        <div class="service-item" bmbLayoutItem [colSm]="0" [colLg]="2" [isDynamicItem]="true">
+            <bmb-interactive-icon [appearance]="'none'" [title]="service.nombre" [description]="'Short Description'"
+                [icon]="service.icono" [horizontal]="false" [layout]="'regular'" [setButtonTemplate]="false"
+                (buttonClick)="clickService( service, 'expandCardServices_workatec')"></bmb-interactive-icon>
+        </div>
+        }
+
+    </section>
+</bmb-home-card>

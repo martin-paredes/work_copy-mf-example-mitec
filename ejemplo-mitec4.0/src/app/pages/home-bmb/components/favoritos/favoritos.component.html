@@ -1,0 +1,15 @@
+<bmb-home-card icon="bookmark" bgIconAppearance="red-primary" title="Favoritos" [dataLocalNav]="[]" [actionHeaders]="[]"
+    [showRightButton]="true" [isMobile]="false" [isExpanded]="false"
+    (onExpandClick)="expandCard('servicios', 'expandCard' + '_servicios' )"
+    [style.view-transition-name]="'expandCard' + '_servicios'">
+
+    <section bmbLayout gapSize="s" margin="none" [dynamicCols]='true' justify="spaceBetween" alignItems="start" style="height: 135px;">
+
+        @for (service of favoritos()| slice: 0:5; track $index) {
+        <bmb-interactive-icon [appearance]="'none'" [title]="service.nombre" [description]="service.descripcion"
+            [icon]="service.icono" [horizontal]="false" [layout]="'regular'" [setButtonTemplate]="false"
+            isBookmarkActiveChange="true"
+            (buttonClick)="clickService(service, 'expandCard' + '_servicios' )"></bmb-interactive-icon>
+        }
+    </section>
+</bmb-home-card>

@@ -1,0 +1,188 @@
+
+// Variable para controlar el tema de Angular Material
+
+// Metronic global styles here
+@import "./assets/sass/style.scss";
+
+
+/* You can add global styles to this file, and also import other style files */
+// Replace above style with this css file to enable RTL styles
+// @import "./assets/css/style.rtl";
+@import './assets/sass/plugins.scss';
+// @import "./assets/css/style.rtl.css";
+@import "./assets/sass/style.angular.scss";
+
+// Keenicons - High quality and pixel perfect font icons available in 3 styles, duotone, outline and solid for Metronic elements
+// @import "./assets/plugins/keenicons/duotone/style.css";
+// @import "./assets/plugins/keenicons/outline/style.css";
+// @import "./assets/plugins/keenicons/solid/style.css";
+
+// @import "flatpickr/dist/flatpickr.css";
+@import "flatpickr/dist/themes/material_blue.css";
+
+@import "./assets/audiencias_css/color_mitec.scss";
+
+
+/* style generales (todo mitec) */
+@import "./assets/audiencias_css/general.scss";
+/* style Alumnos */
+@import "./assets/audiencias_css/alumnos.scss";
+/* style Egresados */
+@import "./assets/audiencias_css/egresados.scss";
+/* style Padres */
+@import "./assets/audiencias_css/padres.scss";
+/* style consejeros */
+@import "./assets/audiencias_css/consejeros.scss";
+/* style padres */
+@import "./assets/audiencias_css/padres.scss";
+
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap/dist/css/bootstrap.css";
+/* style schedule */
+
+
+
+#kt_app_body .nombre-perfil {
+  color: var(--bs-body-color) !important;
+}
+
+
+:root {
+  // Modificación - Equipo Egresado
+  scrollbar-width: 5px !important;
+
+  ::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+  }
+}
+
+
+
+/* style Reservacion */
+.withoutPadding {
+  .mat-dialog-container {
+    overflow: visible;
+    padding: 0 !important;
+  }
+}
+
+.congrats {
+  mat-dialog-container .mat-mdc-dialog-surface {
+    background: transparent !important;
+    box-shadow: none;
+  }
+}
+
+.withoutPadding .flatpickr-calendar {
+  position: fixed !important;
+}
+
+.full-screen-modal-notification>.mat-dialog-container {
+  background: transparent;
+  border-radius: 16px;
+}
+
+.flatpickr-calendar {
+  position: fixed !important;
+}
+
+@media (max-width: 1200px) {
+  .full-screen-modal-notification {
+    max-width: 70vw !important;
+  }
+}
+
+@media (max-width: 500px) {
+  .full-screen-modal-notification {
+    max-width: 90vw !important;
+  }
+}
+
+/*--------------* Modal - Foto de Perfil / ExaTec *---------------*/
+
+.modal_foto_perfil {
+  .mat-dialog-container {
+    padding: 0 !important;
+    border-radius: 8px !important;
+  }
+}
+
+.overlay,
+.cropper {
+  outline: inherit !important;
+}
+
+/*---------------------* Loading / ExaTec *-----------------------*/
+
+.loading {
+  width: 100px;
+  margin: 0 auto;
+}
+
+.loadingAutocomplete {
+  width: 65%;
+  margin: 0 auto;
+}
+
+.error-input {
+  border: 2px solid #a94442 !important;
+  border-radius: 5px !important;
+}
+
+.success-input {
+  border: 2px solid #42a948 !important;
+  border-radius: 5px !important;
+}
+
+.no-wrap {
+  white-space: nowrap;
+  padding-left: 25px;
+}
+
+// mat-error>p {
+//   font-size: 0.7rem;
+//   margin: 0rem;
+// }
+.align-switch {
+  display: flex;
+  margin-bottom: 5px;
+  justify-content: space-between;
+}
+
+/*------------------------*/
+
+
+
+
+/* Estilos Generales - bambo */
+
+/* 
+se aplico esta regla ya que bambo sidebar no permite svg y no acepta los colores
+ */
+#sidebar img {
+  filter: brightness(0) invert(1);
+}
+
+// #sidebar .bmb-active-link {
+//   img {
+//     filter: brightness(0) !important;
+//   }
+// }
+
+// #sidebar .bmb_check-external-link-button-element:hover {
+//   img {
+//     filter: brightness(0) !important;
+//   }
+// }
+
+.bmb_check-external-link-button:has(.bmb_icon-figure) {
+  display: block !important;
+}
+
+// .inactivo {
+//   opacity: 0.5;
+// }

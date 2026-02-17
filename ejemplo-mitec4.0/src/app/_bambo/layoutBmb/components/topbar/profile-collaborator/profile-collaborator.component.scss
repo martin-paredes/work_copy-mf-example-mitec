@@ -1,0 +1,15 @@
+.user-profile {
+    width: 400px;
+    position: absolute;
+    right: 190px;
+    z-index: 999;
+    top: 50%;
+}
+
+@media (max-width: 1000px) {
+    .user-profile{
+        width: 370px;
+        right: 17px;
+
+    }
+}

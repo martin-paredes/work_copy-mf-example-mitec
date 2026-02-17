@@ -1,0 +1,6 @@
+@if (activeProfile()) {
+<div class="user-profile" id="userInfo">
+    <bmb-profile [isStandAlone]="false" [isStudent]="false" [collaboratorData]="ColaboradorData()" [isMobile]="false"
+        (handleCloseSession)="handleCloseSession($event)" (handleCloseProfile)="handleCloseProfile($event)" />
+</div>
+}

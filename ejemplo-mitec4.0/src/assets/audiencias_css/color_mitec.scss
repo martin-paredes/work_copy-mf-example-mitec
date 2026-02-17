@@ -1,0 +1,1110 @@
+:root {
+    /*letras y padding*/
+    --fav-color-active: #F1416C;
+    --fav-color-inactive: #e3e4e9;
+    --color-accent-blue: #009ef7;
+    --notification-no-read: #34B369;
+    --color-accent-blue-text: #fff;
+}
+
+html[data-mitec-theme="light"] {
+    /*letras y padding*/
+    --fav-color-active: #f1416c;
+    --fav-color-inactive: #e3e4e9;
+    --color-accent-blue: #009ef7;
+    --notification-no-read: #34b369;
+    --color-accent-blue-text: #fff;
+
+    --background-search-alternative-disabled: #e9ecef;
+    --background-search-alternative-color-disabled: #707070;
+    --background-search-alternative: white;
+    --background-search-alternative-color: #707070;
+    --background-search-alternative-border: #f1f1f1;
+
+    /*RESERVA SALAS*/
+    /*Modal Salas */
+    .container-modal {
+        background-color: #fff !important;
+    }
+
+    .container-header {
+        background-color: #fff !important;
+    }
+    .formControlDate {
+        background-color: #f8f8f8 !important;
+        border-color: #f8f8f8 !important;
+        color: #92919f !important;
+        transition: color 0.2s ease, background-color 0.2s ease;
+        font-weight: 500;
+        font-family: inherit;
+        font-style: initial;
+        border: none;
+    }
+    .InputText{
+        background-color: #f8f8f8 !important;
+        border-color: #f8f8f8 !important;
+    }
+    .InputText::placeholder{
+        color: #5e6076 !important;
+        opacity: 1;
+        /* Firefox */
+        font-family: inherit !important;
+    }
+    .uTerminos{
+        color: black;
+    }
+    /*FIN RESERVA SALAS*/
+
+    app-my-training-units > * {
+        .listview__item > .listview__content {
+            .uf-calificaciones {
+                .uf-status > .calificacion-banner {
+                    color: #008a22;
+                }
+            }
+            .uf-actividades-compact >  span:not(.lista-unidades) > a {
+                span {
+                    color: #496EDF !important;
+                    i {
+                        color: #496EDF !important;
+                    }
+                }
+            }
+        }
+        .listview__item > .listview__content > .uf-name > a.user__name > .uf-name-id {
+            color: #a86200;
+        }
+        .listview__item > .listview__content > .uf-actividades-compact > .lista-unidades > a:nth-child(1) {
+            span {
+                color: #016C9D;
+                i {
+                    color: #016C9D;
+                }
+            }
+        }
+        .listview__item > .listview__content > .uf-actividades-compact > .lista-unidades > a:nth-child(2) {
+            span {
+                color: #8A8A8A;
+                i {
+                    color: #8A8A8A;
+                }
+            }
+        }
+    }
+    app-modal-resources > *,
+    app-modal-activities > * {
+        table.mat-mdc-table {
+            background-color: #fff;
+            tbody > tr > td > span.listview__heading,
+            thead > tr > th {
+                color: #000;
+            }
+        }
+    }
+
+    app-files-breakdown,
+    app-assignments-breakdown {
+        .row.title-modal {
+            background-color: #fff;
+
+            .col-md-8 > h6.title.listview__heading {
+                color: #000;
+            }
+        }
+        .modal-body > table.mat-mdc-table {
+            background-color: #fff;
+            tbody > tr > td.mat-mdc-cell > span,
+            thead > tr > th > .mat-sort-header-container > .mat-sort-header-content {
+                color: #000;
+            }
+            tbody > tr > td.mat-mdc-cell > strong > a.color-activity {
+                color: #0277bb !important;
+            }
+
+        }
+    }
+
+    app-teaching-learning-table > * {
+        .listview__heading > tbody > tr > td {
+
+            .grade.listado,
+            span > i.done {
+                color: #008a22 !important;
+            }
+            span.code {
+                color: #a86200 !important;
+            }
+            .grade.canvas {
+                color: #C39409;
+            }
+        }
+        div > .text-default > i,
+        div > .text-default {
+            color: #8A8A8A !important;
+        }
+        div > .text-resource > i,
+        div > .text-resource {
+            color: #496EDF !important;
+        }
+        td > div > span.text-activity > i,
+        td > div > span.text-activity {
+            color: #016C9D !important;
+        }
+
+        input.search-input.form-control.form-control-sm.bg-transparent.border-0.border-bottom:focus-visible {
+            outline: 2px solid black !important;
+            color: #8A8A8A !important;
+        }
+
+    }
+
+    app-my-courses > * {
+        .text-course { color: #707070; }
+
+        .border-head{
+            border-bottom: 0.5px solid #707070 !important;
+        }
+
+        table.mi-evaluacion-card > thead > tr {
+            background-color: #fff;
+            th {
+                color: #707070;
+            }
+        }
+     }
+
+    app-my-courses-teacher > * {
+
+        .mat-expansion-indicator::after,
+        .listview__heading > div > span > i,
+        table.listview__heading > thead > tr > th,
+        .cursoNombre {
+            color: #707070;
+        }
+
+    }
+
+    app-my-course-tutors-directors > * {
+
+        .form-control {
+            background-color: white;
+            color: #707070;
+        }
+
+        .mat-expansion-panel-header-title,
+        .mat-expansion-panel-header-description,
+        .mat-expansion-panel-header-title > p {
+            color: #707070;
+        }
+
+        table.mi-evaluacion-card > thead > tr > th,
+        table.mi-evaluacion-card > tbody > tr.item-tutorias {
+            border-bottom: 1px solid #707070;
+        }
+
+        .mat-expansion-panel {
+            background-color: #eee;;
+        }
+    }
+
+    app-filters > * {
+        .filtros-mis-competencias-activos {
+            background-color: #ccc;
+        }
+
+        .filter-competencias > .filtros-mis-competencias-activos > .filtros-mis-competencias-activos--label,
+        .filter-competencias > .filtros-mis-competencias-activos > .filtros-mis-competencias-eraser > button,
+        .btns-cambio-de-vista > button > i {
+            color: #707070;
+        }
+
+        .filtros-mis-competencias-multiselect > .btn-group > button {
+            border: #ccc 1px solid !important;
+        }
+    }
+
+    app-filters-escala > * {
+        .status-list-mis-comptenciasv2 {
+            background-color: #eee;
+        }
+        .status-list-mis-comptenciasv2 > .title-escala,
+        .custom-progress > .link-escala-2222 > i {
+            color: #707070;
+        }
+    }
+
+    app-my-competencies > * {
+        .card-wow-miscompentencias--evidencias--item:nth-child(odd),
+        .subcompetencia-item:nth-child(odd) {
+            background-color: #eee;
+        }
+        .card-wow-miscompentencias--evidencias>.card-wow-miscompentencias--evidencias--item>.evidencia-info>.evidencia-info--nombre {
+            color: #707070;
+            border-bottom-color: #707070;
+        }
+        .card-wow-miscompentencias--evidencias--item > .evidencia-info > .evidencia-info--ids > span.border-clave-evidencia {
+            border-right-color: #707070 !important;
+        }
+        .card-wow-miscompentencias--header,
+        .card-wow-miscompentencias .card-block .table .subcompetencia-item--nombre,
+        .card-wow-miscompentencias--evidencias--item .evidencia-links > a > i:last-child {
+            color: #707070;
+        }
+    }
+
+    app-integral-board-ratings-teachers > * {
+        table.table.listview__heading {
+            color: #707070;
+        }
+    }
+    app-lista-alumno-paginator > * {
+        .mat-line.listview__heading.nombreCurso {
+            color: #707070;
+        }
+        .mat-mdc-paginator {
+            background: rgba($color: #000000, $alpha: 0.1);
+            color: #707070;
+        }
+        .mat-mdc-paginator-icon {
+            fill: #707070;
+        }
+    }
+
+    app-children-grades > * {
+        .container-wscroll > table > thead {
+            background: white;
+        }
+        .container-wscroll > table > tbody > tr > td,
+        .container-wscroll > table > tbody > tr > td > a {
+            color: #707070;
+        }
+    }
+
+    app-schedule-student > *{
+        .cal-open-day-events {
+            color: black;
+            background-color: #ededed !important;
+            box-shadow: inset 0 0 10px 0 rgba(42, 42, 42, 0.5);
+        }
+    }
+
+    app-schedule-professor > *{
+
+        .cal-open-day-events {
+            color: black;
+            background-color: #ededed !important;
+            box-shadow: inset 0 0 10px 0 rgba(0, 0, 0, 0.5);
+        }
+    }
+
+    app-student-report-card-dumb-tables > * {
+        tr > *{
+            border-color: var(--bs-text-gray-400) !important;
+            border-style: solid !important;
+        }
+
+        .border-dot {
+            border-left-width: 0.12rem !important;
+        }
+    }
+
+    app-student-report-card-dumb-period-selector > * {
+
+        &::-webkit-scrollbar {
+            width: 5px !important;
+            scrollbar-color: #888888 !important;
+        }
+
+        &::-webkit-scrollbar-track {
+              box-shadow: 0 0 6px rgba(0,0,0) !important;
+              border-radius: 10px;
+        }
+
+        &::-webkit-scrollbar-thumb {
+              border-radius: 10px;
+              box-shadow: inset 0 0 6px rgba(0,0,0) !important;
+        }
+
+    }
+
+    app-document-status > *{
+        .tdBorder {
+            border-right: dashed 1px #f4f4f4 !important;
+        }
+        .colorError {
+            color: white !important;
+        }
+    }
+
+    .swal2-popup {
+        background: #FFFFFF;
+    }
+
+    .swal2-title,
+    .swal2-content {
+        color: #232323;
+    }
+
+}
+
+html[data-mitec-theme="dark"] {
+    --fav-color-active: #F1416C;
+    --fav-color-inactive: #e3e4e9;
+    --color-accent-blue: #009ef7;
+    --notification-no-read: #34B369;
+    --color-accent-blue-text: #fff;
+
+    --background-search-alternative-disabled: rgba(0, 0, 0, 0.9);
+    --background-search-alternative-color-disabled: white;
+    --background-search-alternative: rgba(255, 255, 255, 0.2);
+    --background-search-alternative-color: white;
+    --background-search-alternative-border: rgba(255, 255, 255, 0.5);
+    --background-dropdown-menu-report: #3F4850;
+
+    /*RESERVA SALAS*/
+    /*Modal Salas */
+    .container-modal {
+        background-color: #1e1d2d !important;
+
+    }
+    .container-header {
+        background-color: #1e1d2d !important;
+
+    }
+    .formControlDate {
+        background-color: #1b1a29 !important;
+        border-color: #1b1a29 !important;
+        color: #92919f !important;
+        transition: color 0.2s ease, background-color 0.2s ease;
+        font-weight: 500;
+        font-family: inherit;
+        font-style: initial;
+        border: none;
+    }
+    .formControlDate::placeholder {
+        color: #92919f !important;
+    }
+    .InputText{
+        background-color: #1b1a29 !important;
+        border-color: #1b1a29 !important;
+    }
+    .InputText::placeholder{
+        color: #92909f !important;
+        opacity: 1;
+        /* Firefox */
+        font-family: inherit !important;
+    }
+    /* Confirmacion Salas*/
+    .mdc-text-field--filled:not(.mdc-text-field--disabled) {
+        background-color: #1b1a29 !important;
+    }
+    .InputInvitarColaborador {
+        color: #92919f !important;
+    }
+    .InputInvitarColaborador::placeholder {
+        /* Chrome, Firefox, Opera, Safari 10.1+ */
+        color: #565674 !important;
+        opacity: 1;
+        /* Firefox */
+        font-family: inherit !important;
+    }
+    .uTerminos{
+        color: white;
+    }
+     /*FIN RESERVA SALAS*/
+
+     app-my-training-units > * {
+        .listview__item > .listview__content > .uf-actividades-compact > .lista-unidades > a:nth-child(2) {
+            span {
+                color: #8A8A8A;
+                i {
+                    color: #8A8A8A;
+                }
+            }
+        }
+    }
+    app-modal-resources > *,
+    app-modal-activities > * {
+        table.mat-mdc-table {
+            background-color: #1e1e2d;
+            tbody > tr > td > span.listview__heading,
+            thead > tr > th {
+                color: #fff;
+            }
+        }
+    }
+
+    app-files-breakdown,
+    app-assignments-breakdown {
+        .row.title-modal {
+            background-color: #1e1e2d;
+
+            .col-md-8 > h6.title.listview__heading {
+                color: #fff;
+            }
+        }
+        .modal-body > table.mat-mdc-table {
+            background-color: #1e1e2d;
+            tbody > tr > td.mat-mdc-cell > span,
+            thead > tr > th.mat-mdc-header-cell {
+                color: #fff;
+            }
+            tbody > tr > td.mat-mdc-cell > strong > a.color-activity {
+                color: #03A9F4 !important;
+            }
+
+        }
+    }
+
+     app-my-courses > * {
+        .text-course { color: #fff; }
+
+        .border-head{
+            border-bottom: 0.5px solid #fff !important;
+        }
+
+        table.mi-evaluacion-card > thead > tr {
+            background-color: #151521;
+            th {
+                color: #fff;
+            }
+        }
+     }
+
+     app-my-courses-teacher > * {
+
+        .mat-expansion-indicator::after,
+        .listview__heading > div > span > i,
+        table.listview__heading > thead > tr > th,
+        .cursoNombre {
+            color: #fff;
+        }
+
+    }
+
+    app-my-course-tutors-directors > * {
+
+        .form-control {
+            background-color: white;
+            color: #707070;
+        }
+
+        .mat-expansion-panel-header-title,
+        .mat-expansion-panel-header-description,
+        .mat-expansion-panel-header-title > p {
+            color: #fff;
+        }
+
+        table.mi-evaluacion-card > thead > tr > th,
+        table.mi-evaluacion-card > tbody > tr.item-tutorias {
+            border-bottom: 1px solid #fff;
+        }
+
+        .mat-expansion-panel {
+            background-color: rgba($color: #000000, $alpha: 0.2);
+        }
+    }
+
+    app-filters > * {
+        .filtros-mis-competencias-activos {
+            background-color: #000;
+        }
+
+        .filter-competencias > .filtros-mis-competencias-activos > .filtros-mis-competencias-activos--label,
+        .filter-competencias > .filtros-mis-competencias-activos > .filtros-mis-competencias-eraser > button,
+        .btns-cambio-de-vista > button > i {
+            color: #fff;
+        }
+        .filtros-mis-competencias-multiselect > .btn-group > button {
+            border: white 1px solid !important;
+        }
+
+    }
+
+    app-filters-escala > * {
+        .status-list-mis-comptenciasv2 {
+            background-color: rgba($color: #000000, $alpha: 0.2);
+        }
+        .status-list-mis-comptenciasv2 > .title-escala,
+        .custom-progress > .link-escala-2222 > i {
+            color: white;
+        }
+    }
+
+    app-my-competencies > * {
+        .card-wow-miscompentencias--evidencias--item:nth-child(odd),
+        .subcompetencia-item:nth-child(odd) {
+            background-color: rgba($color: #000000, $alpha: 0.2);
+        }
+        .card-wow-miscompentencias--evidencias>.card-wow-miscompentencias--evidencias--item>.evidencia-info>.evidencia-info--nombre {
+            color: #fff;
+            border-bottom-color: #fff;
+        }
+        .card-wow-miscompentencias--evidencias--item > .evidencia-info > .evidencia-info--ids > span.border-clave-evidencia {
+            border-right-color: #fff !important;
+        }
+        .card-wow-miscompentencias--header,
+        .card-wow-miscompentencias .card-block .table .subcompetencia-item--nombre,
+        .card-wow-miscompentencias--evidencias--item .evidencia-links > a > i:last-child {
+            color: #fff;
+        }
+    }
+
+    app-teaching-learning-table > * {
+        table.listview__heading > tbody > tr > td > div > span.text-default > i,
+        table.listview__heading > tbody > tr > td > div > span.text-default {
+            color: #8A8A8A !important;
+        }
+        table.listview__heading > tbody > tr > td > div > span.text-resource > i,
+        table.listview__heading > tbody > tr > td > div > span.text-resource {
+            color: #96e6d9;
+        }
+        input.search-input.form-control.form-control-sm.bg-transparent.border-0.border-bottom:focus-visible {
+            outline: 2px solid #8A8A8A !important;
+            color: #FFF !important;
+        }
+    }
+
+    app-integral-board-ratings-teachers > * {
+        table.table.listview__heading {
+            color: #fff;
+        }
+    }
+
+    app-lista-alumno-paginator > * {
+        .mat-line.listview__heading.nombreCurso {
+            color: white;
+        }
+
+        .mat-mdc-paginator {
+            background: rgba($color: #000000, $alpha: 0.1);
+            color: #fff;
+        }
+        .mat-mdc-paginator-icon {
+            fill: white;
+        }
+    }
+
+    app-student-report-card-dumb-tables > * {
+        tr > *{
+            border-color: var(--bs-text-gray-400) !important;
+            border-style: solid !important;
+        }
+
+        .border-dot {
+            border-left-width: 0.12rem !important;
+        }
+    }
+
+    app-student-report-card-dumb-period-selector > * {
+        .dropdown-menu{
+            --bs-dropdown-bg: var(--background-dropdown-menu-report) !important;
+        }
+    }
+
+    app-children-grades > * {
+        .container-wscroll > table > thead {
+            background-color: #151521;
+        }
+        .container-wscroll > table > tbody > tr > td,
+        .container-wscroll > table > tbody > tr > td > a {
+            color: #fff;
+        }
+    }
+
+    app-schedule-student > *{
+        .cal-day-headers {
+            color: white;
+        }
+
+        .cal-today{
+            background-color: #2d2d45 !important;
+            color: white;
+        }
+
+        .cal-hour-segment:hover{
+            background-color: #2d2d45 !important;
+        }
+
+        .cal-time {
+            color: white;
+        }
+
+        .cal-weekend span{
+            color: white !important;
+        }
+
+        .cal-disabled {
+            background-color: rgb(62, 62, 62, 0.1),
+        }
+
+        .cal-disabled .cal-day-number {
+            opacity: 0.1;
+          }
+
+        .container-tarjetas{
+            color: #151521;
+        }
+
+        .cal-month-view {
+            background-color: #1A1A27;
+        }
+
+        .cal-hour-odd{
+            background-color: #202030;
+        }
+
+        .cal-week-view {
+            background-color: #1A1A27;
+        }
+
+        .modal-header {
+            .close-icon{
+                background-color: #FFFFFF;
+            }
+        }
+    }
+
+    app-schedule-professor > *{
+        .cal-day-headers {
+            color: white;
+        }
+
+        .cal-time {
+            color: white;
+        }
+
+        .cal-weekend span{
+            color: white !important;
+        }
+
+        .cal-today{
+            background-color: #2d2d45 !important;
+            color: white;
+        }
+
+        .cal-hour-segment:hover{
+            background-color: #2d2d45 !important;
+        }
+
+        .cal-disabled {
+            background-color: rgba(62, 62, 62, 0.1),
+        }
+
+        .cal-disabled .cal-day-number {
+            opacity: 0.1;
+          }
+
+        .tarjeta-body{
+            font-size: 14px;
+            color: #151521;
+        }
+
+        .tarjeta-horario{
+            font-size: 14px !important;
+            color: #151521;
+        }
+
+        .cal-month-view {
+            background-color: #1A1A27;
+        }
+
+        .cal-hour-odd{
+            background-color: #202030;
+        }
+
+        .cal-week-view {
+            background-color: #1A1A27;
+        }
+
+        .modal-header {
+            .close-icon{
+                background-color: #FFFFFF !important;
+            }
+        }
+    }
+
+    app-document-status > *{
+        .tdBorder {
+            border-right: dashed 1px #28293d !important;
+        }
+        .colorError {
+            color: #151521 !important;
+        }
+    }
+
+
+    .swal2-popup {
+        background: #2b343a;
+    }
+
+    .swal2-title,
+    .swal2-content {
+        color: #FFFFFF;
+    }
+
+}
+
+html[data-mitec-theme="blue"] {
+    --fav-color-active: #F1416C;
+    --fav-color-inactive: #e3e4e9;
+    --color-accent-blue: #009ef7;
+    --notification-no-read: #34B369;
+    --color-accent-blue-text: #fff;
+     /*RESERVA SALAS*/
+    /*Modal Salas */
+    .container-modal {
+        background-color: #1e1d2d !important;
+
+    }
+    .container-header {
+        background-color: #1e1d2d !important;
+
+    }
+    .formControlDate {
+        background-color: #1b1a29 !important;
+        border-color: #1b1a29 !important;
+        color: #92919f !important;
+        transition: color 0.2s ease, background-color 0.2s ease;
+        font-weight: 500;
+        font-family: inherit;
+        font-style: initial;
+        border: none;
+    }
+    .formControlDate::placeholder {
+        color: #92919f !important;
+    }
+    .InputText{
+        background-color: #1b1a29 !important;
+        border-color: #1b1a29 !important;
+    }
+    .InputText::placeholder{
+        color: #92909f !important;
+        opacity: 1;
+        /* Firefox */
+        font-family: inherit !important;
+    }
+    /* Confirmacion Salas*/
+    .mdc-text-field--filled:not(.mdc-text-field--disabled) {
+        background-color: #1b1a29 !important;
+    }
+    .InputInvitarColaborador {
+        color: #92919f !important;
+    }
+    .InputInvitarColaborador::placeholder {
+        /* Chrome, Firefox, Opera, Safari 10.1+ */
+        color: #565674 !important;
+        opacity: 1;
+        /* Firefox */
+        font-family: inherit !important;
+    }
+    .uTerminos{
+        color: white;
+    }
+     /*FIN RESERVA SALAS*/
+
+     app-my-training-units > * {
+        .listview__item > .listview__content > .uf-actividades-compact > .lista-unidades > a:nth-child(2) {
+            span {
+                color: #8A8A8A;
+                i {
+                    color: #8A8A8A;
+                }
+            }
+        }
+    }
+    app-modal-resources > *,
+    app-modal-activities > * {
+        table.mat-mdc-table {
+            background-color: #1e1e2d;
+            tbody > tr > td > span.listview__heading,
+            thead > tr > th {
+                color: #fff;
+            }
+        }
+    }
+
+    app-files-breakdown,
+    app-assignments-breakdown {
+        .row.title-modal {
+            background-color: #1e1e2d;
+
+            .col-md-8 > h6.title.listview__heading {
+                color: #fff;
+            }
+        }
+        .modal-body > table.mat-mdc-table {
+            background-color: #1e1e2d;
+            tbody > tr > td.mat-mdc-cell > span,
+            thead > tr > th > .mat-sort-header-container > .mat-sort-header-content {
+                color: #fff;
+            }
+            tbody > tr > td.mat-mdc-cell > strong > a.color-activity {
+                color: #03A9F4 !important;
+            }
+
+        }
+    }
+
+     app-my-courses > * {
+        .text-course { color: #fff; }
+        .border-head{
+            border-bottom: 0.5px solid #fff !important;
+        }
+
+        table.mi-evaluacion-card > thead > tr {
+            background-color: #151521;
+            th {
+                color: #fff;
+            }
+        }
+     }
+
+    app-my-courses-teacher > * {
+
+        .mat-expansion-indicator::after,
+        .listview__heading > div > span > i,
+        table.listview__heading > thead > tr > th,
+        .cursoNombre {
+            color: #fff;
+        }
+
+    }
+
+    app-my-course-tutors-directors > * {
+
+        .form-control {
+            background-color: white;
+            color: #707070;
+        }
+
+        .mat-expansion-panel-header-title,
+        .mat-expansion-panel-header-description,
+        .mat-expansion-panel-header-title > p {
+            color: #fff;
+        }
+
+        table.mi-evaluacion-card > thead > tr > th,
+        table.mi-evaluacion-card > tbody > tr.item-tutorias {
+            border-bottom: 1px solid #fff;
+        }
+
+        .mat-expansion-panel {
+            background-color: rgba($color: #000000, $alpha: 0.2);
+        }
+    }
+
+    app-filters > * {
+        .filtros-mis-competencias-activos {
+            background-color: #000;
+        }
+
+        .filter-competencias > .filtros-mis-competencias-activos > .filtros-mis-competencias-activos--label,
+        .filter-competencias > .filtros-mis-competencias-activos > .filtros-mis-competencias-eraser > button,
+        .btns-cambio-de-vista > button > i {
+            color: #fff;
+        }
+
+        .filtros-mis-competencias-multiselect > .btn-group > button {
+            border: white 1px solid !important;
+        }
+
+    }
+
+    app-filters-escala > * {
+        .status-list-mis-comptenciasv2 {
+            background-color: rgba($color: #000000, $alpha: 0.2);
+        }
+        .status-list-mis-comptenciasv2 > .title-escala,
+        .custom-progress > .link-escala-2222 > i {
+            color: white;
+        }
+    }
+
+    app-my-competencies > * {
+        .card-wow-miscompentencias--evidencias--item:nth-child(odd),
+        .subcompetencia-item:nth-child(odd) {
+            background-color: rgba($color: #000000, $alpha: 0.2);
+        }
+        .card-wow-miscompentencias--evidencias>.card-wow-miscompentencias--evidencias--item>.evidencia-info>.evidencia-info--nombre {
+            color: #fff;
+            border-bottom-color: #fff;
+        }
+        .card-wow-miscompentencias--evidencias--item > .evidencia-info > .evidencia-info--ids > span.border-clave-evidencia {
+            border-right-color: #fff !important;
+        }
+        .card-wow-miscompentencias--header,
+        .card-wow-miscompentencias .card-block .table .subcompetencia-item--nombre,
+        .card-wow-miscompentencias--evidencias--item .evidencia-links > a > i:last-child {
+            color: #fff;
+        }
+    }
+    app-teaching-learning-table > * {
+        table.listview__heading > tbody > tr > td > div > span.text-default > i,
+        table.listview__heading > tbody > tr > td > div > span.text-default {
+            color: #8A8A8A !important;
+        }
+        input.search-input.form-control.form-control-sm.bg-transparent.border-0.border-bottom:focus-visible {
+            outline: 2px solid #8A8A8A !important;
+            color: #FFF !important;
+        }
+    }
+    app-integral-board-ratings-teachers > * {
+        table.table.listview__heading {
+            color: #fff;
+        }
+    }
+    app-lista-alumno-paginator > * {
+        .mat-line.listview__heading.nombreCurso {
+            color: white;
+        }
+        .mat-mdc-paginator {
+            background: rgba($color: #000000, $alpha: 0.1);
+            color: #fff;
+        }
+        .mat-mdc-paginator-icon {
+            fill: white;
+        }
+    }
+
+    app-student-report-card-dumb-tables > * {
+        tr > *{
+            border-color: var(--bs-text-gray-400) !important;
+            border-style: solid !important;
+        }
+
+        .border-dot {
+            border-left-width: 0.12rem !important;
+        }
+
+        .dropdown-menu{
+            background-color: #3F4850 !important;
+        }
+    }
+
+    app-children-grades > * {
+        .container-wscroll > table > thead {
+            background-color: #151521;
+        }
+        .container-wscroll > table > tbody > tr > td,
+        .container-wscroll > table > tbody > tr > td > a {
+            color: #fff;
+        }
+    }
+
+    app-schedule-student > *{
+        .cal-day-headers {
+            color: white;
+        }
+
+        .cal-time {
+            color: white;
+        }
+
+        .cal-weekend span{
+            color: white !important;
+        }
+
+        .cal-today{
+            background-color: #515368 !important;
+            color: white;
+        }
+
+        .cal-hour-segment:hover{
+            background-color: #515368 !important;
+        }
+
+        .cal-disabled {
+            background-color: rgba(62, 62, 62, 0.1),
+        }
+
+        .cal-disabled .cal-day-number {
+            opacity: 0.1;
+          }
+
+        .container-tarjetas{
+            color: #151521;
+        }
+
+        .cal-month-view {
+            background-color: #2e3050;
+        }
+
+        .cal-hour-odd{
+            background-color: #37395f;
+        }
+
+        .cal-week-view {
+            background-color: #2e3050;
+        }
+
+        .modal-header {
+            .close-icon{
+                background-color: #FFFFFF !important;
+            }
+        }
+    }
+
+    app-schedule-professor > *{
+        .cal-day-headers {
+            color: white;
+        }
+
+        .cal-time {
+            color: white;
+        }
+
+        .cal-weekend span{
+            color: white !important;
+        }
+
+        .cal-today{
+            background-color: #515368 !important;
+            color: white;
+        }
+
+        .cal-hour-segment:hover{
+            background-color: #515368 !important;
+        }
+
+        .cal-disabled {
+            background-color: rgba(62, 62, 62, 0.1),
+        }
+
+        .cal-disabled .cal-day-number {
+            opacity: 0.1;
+          }
+
+        .container-tarjetas{
+            color: #151521;
+        }
+
+        .cal-month-view {
+            background-color: #2e3050;
+        }
+
+        .cal-hour-odd{
+            background-color: #37395f;
+        }
+
+        .cal-week-view {
+            background-color: #2e3050;
+        }
+
+        .modal-header {
+            .close-icon{
+                background-color: #FFFFFF !important;
+            }
+        }
+    }
+
+    .swal2-popup {
+        background: #202535;
+    }
+
+    .swal2-title,
+    .swal2-content {
+        color: #FFFFFF;
+    }
+
+}

@@ -1,0 +1,96 @@
+<section class="main-layout">
+
+    <div style="width: 80%; padding-top: 25px;">
+        <div class="font-regular-6">
+            <span> {{ message }} </span>
+            <span class="">{{ date }}</span>
+        </div>
+
+        <button bmbButton size="small" (click)="returnToLegacyPortal()">
+            <label for="" style="color: #56ace8; cursor: pointer;">Regresar a versión tradicional</label>
+        </button>
+    </div>
+
+    <div class="layout-dot-paginator">
+        <bmb-multi-dot-paginator [title]="''" [subtitle]="''">
+            <!-- servicios -->
+            <bmb-multi-dot-paginator-item>
+                <section bmbLayout gapSize="xl" justify="stretch" alignItems="stretch">
+
+                    <app-dinamyc-cards bmbLayoutItem margin="none" [colSm]="4" [colLg]="12" [services]="{
+                        title: 'Work@Tec',
+                        icon: 'design_services',
+                        id: 'work-tec'
+                    }" [category]="'Section-Mi-Experiencia'"></app-dinamyc-cards>
+
+
+                    <app-favoritos bmbLayoutItem margin="none" [colSm]="4" [colLg]="12"></app-favoritos>
+
+
+                </section>
+            </bmb-multi-dot-paginator-item>
+
+            <!-- timestream -->
+
+            <bmb-multi-dot-paginator-item>
+
+
+                <section bmbLayout justify="stretch" gapSize="xl" alignItems="stretch">
+
+                    <section bmbLayoutItem margin="none" [colLg]="12">
+
+                        <app-mf-cards></app-mf-cards>
+
+                    </section>
+                </section>
+
+
+
+            </bmb-multi-dot-paginator-item>
+
+            <bmb-multi-dot-paginator-item>
+
+
+                <section bmbLayout justify="stretch" gapSize="xl" alignItems="stretch">
+
+                    <section bmbLayoutItem margin="none" [colLg]="12">
+
+                        <app-reserva-espacios></app-reserva-espacios>
+
+                    </section>
+                    <section bmbLayoutItem [colLg]="6">
+
+                        <app-conecta></app-conecta>
+
+                    </section>
+
+                    <section bmbLayoutItem [colLg]="6">
+                        <bmb-sounds-card [title]="'Tec Sounds Radio'" [subtitle]="'98.76 FM'" [ratio]="'8/9'"
+                            width="auto"></bmb-sounds-card>
+                    </section>
+
+                </section>
+
+
+
+            </bmb-multi-dot-paginator-item>
+            <!-- More elements -->
+        </bmb-multi-dot-paginator>
+    </div>
+
+    <!-- <div class="bmb_padding-m" style="width: 80%">
+        <bmb-card-content padding="none">
+            <bmb-chat-bar [style.view-transition-name]="'chatbot'" [placeholder]="'¿Qué deseas encontrar hoy?'"
+                (onSendMessage)="sendMessage($event)"
+                [botList]="[{name: 'TecBot', icon: '/assets/images/bot-icons/bot_tecStandar.svg'}, {name: 'ChatGPT', icon: '/assets/images/bot-icons/bot_tecGPT.svg'}, {name: 'Comment', icon: '/assets/images/bot-icons/comment.svg'}, {name: 'New', icon: '/assets/images/bot-icons/new.svg'}, {name: 'BotSchool', icon: '/assets/images/bot-icons/bot_tecSchool.svg'}, {name: 'BotTech', icon: '/assets/images/bot-icons/bot_tecTech.svg'}, {name: 'BotSport', icon: '/assets/images/bot-icons/bot_tecSport.svg'}, {name: 'BotPhone', icon: '/assets/images/bot-icons/bot_tecPhone.svg'}, {name: 'BotMedic', icon: '/assets/images/bot-icons/bot_health.svg'}, {name: 'BotScience', icon: '/assets/images/bot-icons/bot_tecScience.svg'}, {name: 'Backup', icon: '/assets/images/bot-icons/backup.svg'}]"
+                [currentBot]="{name: 'TecBot', icon: '/assets/images/bot-icons/bot_tecStandar.svg'}"
+                [isLoading]="false"></bmb-chat-bar>
+        </bmb-card-content>
+    </div> -->
+
+
+    <bmb-home-card-chat leftIcon="chevron_left" icon="bot_tecStandar" bgIconAppearance="gray-charade-500"
+        title="Asistente TECbot" contentPadding="none" subtitle="Assitente TECbot" [messagesHistory]="messages"
+        [mode]="'compact'" [(currentBot)]="currentBot">
+    </bmb-home-card-chat>
+</section>

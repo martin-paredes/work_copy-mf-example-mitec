@@ -1,0 +1,10 @@
+.tarjeta-calendar .cal-month-view {
+    background-color: var(--#{$prefix}app-footer-bg-color);
+    .cal-day-number {
+        color: var(--bs-gray-700) !important;
+    }
+}
+
+.cal-month-view .cal-cell-row:hover {
+    background-color: transparent !important;
+}

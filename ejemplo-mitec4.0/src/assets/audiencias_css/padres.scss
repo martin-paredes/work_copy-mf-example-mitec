@@ -1,0 +1,166 @@
+.tarjeta-calendar .cal-month-view {
+  mwl-calendar-month-cell {
+    background-color: none;
+  }
+
+  .cal-day-badge {
+    margin-top: 2px;
+    margin-left: 3px;
+    font-size: 9px;
+    padding: 2px 4px;
+  }
+
+  .cal-day-cell.cal-today .cal-day-number {
+    margin-top: 3px;
+    font-size: 1.2rem;
+  }
+
+  .cal-cell-top {
+    min-height: 45px;
+    height: 45px;
+  }
+
+  .cal-day-cell {
+    height: 45px;
+    min-height: 45px;
+  }
+}
+
+.tarjeta-calendar {
+  .ngb-dp-month {
+    background-color: white;
+  }
+
+  .ngb-dp-day {
+    width: 2.5rem;
+  }
+}
+
+.tarjeta-calendar {
+  font-size: 11px;
+
+  .cal-week-view {
+    min-width: auto !important;
+  }
+
+  @media (max-width: 450px) {
+    font-size: 11px;
+
+    .cal-month-view .cal-day-number {
+      margin-top: 6px;
+      margin-right: 14px;
+    }
+  }
+}
+
+.ellipsis-service {
+  display: -webkit-box;
+  height: fit-content;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: start;
+}
+
+// start custom styles ngb carousel
+.avisos {
+  .carousel-indicators {
+    top: 0 !important;
+    left: 0 !important;
+    right: inherit;
+    margin: 20px;
+    height: fit-content;
+
+    background: #0000003d;
+    border-radius: 16px;
+    padding: 8px !important;
+  }
+
+  .carousel-inner {
+    border-radius: 16px;
+  }
+
+  .carousel-indicators button.active {
+    transition: all 0.3s ease 0s;
+    border-radius: 10px !important;
+    background-color: #3699ff !important;
+    width: 16px;
+    border: none;
+  }
+
+  .carousel-indicators button {
+    opacity: 1;
+    transition: all 0.3s ease 0s;
+    background-color: #fff !important;
+    border-radius: 50%;
+    height: 6px;
+    width: 6px;
+    border: none;
+  }
+
+  .carousel-control-next , .carousel-control-prev {
+    background: #0000003d;
+    border-radius: 16px;
+    height: fit-content;
+    width: auto;
+    padding: 6px;
+    top: 50%;
+    margin-right: 6px;
+    margin-left: 6px;
+    opacity: 1;
+  }
+
+
+  
+  .carousel-control-prev-icon, .carousel-control-next-icon {
+    width: 19px !important;
+    height: 19px !important;
+    filter: invert(0) grayscale(100) !important;
+  }
+
+}
+
+.avisos.conecta {
+  .carousel-indicators {
+    top: 9px !important;
+    left: 85px !important;
+  }
+}
+
+.cdk-overlay-pane.caritometro {
+  width: 92%;
+  height: 75% !important;
+}
+
+@media (max-width: 500px) {
+  .cdk-overlay-pane.caritometro {
+    width: 100%;
+    height: 75% !important;
+  }
+}
+
+.caritometro mat-dialog-content {
+  padding: 0px;
+}
+
+.caritometro mat-dialog-container {
+  padding: 0px 28px;
+  overflow: hidden;
+}
+
+.caritometro mat-dialog-container {
+  padding: 0px !important;
+  overflow: hidden;
+
+  mat-dialog-content {
+    padding: 3px !important;
+  }
+
+  iframe {
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
+// end custom styles ngb carousel

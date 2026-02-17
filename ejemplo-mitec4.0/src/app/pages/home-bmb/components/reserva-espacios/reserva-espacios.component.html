@@ -1,0 +1,24 @@
+<bmb-home-card icon="schedule" bgIconAppearance="green-light" title="Reserva de espacios"
+    [dataLocalNav]='[]' [actionHeaders]='[]' [showRightButton]='false' [isMobile]='false' [style.view-transition-name]="'reservaciones'">
+
+
+    <div style="justify-content: center; display: flex;">
+
+        <bmb-interactive-icon style="margin: 8px 15px;" [appearance]="'creative_plantation'" [title]="'Salas'"
+            [description]="'Short Description'" [icon]="'groups'" [horizontal]="false" [target]="'_blank'"
+            [link]="'https://www.youtube.com/'" [layout]="'regular'" [setButtonTemplate]="false"
+            (buttonClick)="buttonClick($event)"></bmb-interactive-icon>
+
+        <bmb-interactive-icon style="margin: 8px 15px;" [appearance]="'creative_plantation'" [title]="'Vehículos'"
+            [description]="'Short Description'" [icon]="'directions_car'" [horizontal]="false" [target]="'_blank'"
+            [link]="'https://www.youtube.com/'" [layout]="'regular'" [setButtonTemplate]="false"
+            (buttonClick)="buttonClick($event)"></bmb-interactive-icon>
+
+        <bmb-interactive-icon style="margin: 8px 15px;" [appearance]="'creative_plantation'" [title]="'Report@Tec'"
+            [description]="'Short Description'" [icon]="'error'" [horizontal]="false" [target]="'_blank'"
+            [link]="'/reporta-tec'" [layout]="'regular'" [setButtonTemplate]="false"
+            (buttonClick)="buttonClick($event)"></bmb-interactive-icon>
+    </div>
+
+
+</bmb-home-card>

@@ -1,0 +1,33 @@
+.user-profiles {
+    height: 420px;
+    width: 480px;
+    top: 50%;
+    z-index: 999;
+    position: absolute;
+    right: 362px;
+}
+
+.show {
+    display: block !important;
+}
+
+
+@media (max-width: 450px) {
+    .user-profiles {
+        right: 0px;
+        z-index: 9999;
+        top: 60px;
+        width: -webkit-fill-available;
+    }
+}
+
+@media (max-width: 1000px) {
+    .user-profile {
+        right: 20px;
+    }
+
+    .user-notifications {
+        width: 400px;
+        right: 8px;
+    }
+}

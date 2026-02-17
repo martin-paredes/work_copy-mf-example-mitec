@@ -1,0 +1,9 @@
+<bmb-home-card leftIcon="bookmark" icon="pending_actions" bgIconAppearance="red-light" title="Mis acciones"
+    [dataLocalNav]='[]' [actionHeaders]='[]' [showRightButton]='true' [isMobile]='false'>
+
+    <div style="overflow: scroll;max-height: 450px;">
+
+        <bmb-timestream [isMicro]="false" [lang]="'es'" [dateFormat]="'yyyy-MM-dd'" [events]="events"
+            [clamp]="{min: 0, max: '100px', size: '100%'}"></bmb-timestream>
+    </div>
+</bmb-home-card>

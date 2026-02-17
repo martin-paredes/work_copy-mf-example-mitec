@@ -1,0 +1,14 @@
+.user-notifications {
+    width: 480px;
+    top: 60px;
+    z-index: 90;
+    position: absolute;
+    right: 270px;
+}
+
+@media (max-width: 450px) {
+    .user-notifications {
+        right: 0px;
+        width: -webkit-fill-available;
+    }
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Uso - Formulario Web Component</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+
+        .example-section {
+            margin: 30px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .code-example {
+            background: #f8f8f8;
+            padding: 15px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Formulario Web Component - Native Federation</h1>
+
+        <div class="example-section">
+            <h2>Ejemplo 1: Configuración Básica</h2>
+            <div class="code-example">
+                &lt;formulario-widget&gt;&lt;/formulario-widget&gt;
+            </div>
+            <formulario-widget></formulario-widget>
+        </div>
+
+        <div class="example-section">
+            <h2>Ejemplo 2: Con Propiedades Personalizadas</h2>
+            <div class="code-example">
+                &lt;formulario-widget
+                title="Mi Formulario Personalizado"
+                subtitle="Configuración avanzada"
+                is-mobile="true"&gt;
+                &lt;/formulario-widget&gt;
+            </div>
+            <formulario-widget title="Mi Formulario Personalizado" subtitle="Configuración avanzada" is-mobile="true">
+            </formulario-widget>
+        </div>
+
+        <div class="example-section">
+            <h2>Ejemplo 3: Con Event Listeners</h2>
+            <div class="code-example">
+                &lt;formulario-widget id="formulario-events"&gt;&lt;/formulario-widget&gt;
+                &lt;script&gt;
+                const formulario = document.getElementById('formulario-events');
+                formulario.addEventListener('expandClicked', (event) => {
+                console.log('Expand event received:', event.detail);
+                });
+                formulario.addEventListener('closeClicked', (event) => {
+                console.log('Close event received:', event.detail);
+                });
+                formulario.addEventListener('backClicked', (event) => {
+                console.log('Back event received:', event.detail);
+                });
+                &lt;/script&gt;
+            </div>
+            <formulario-widget id="formulario-events"></formulario-widget>
+        </div>
+    </div>
+
+    <!-- Cargar el módulo de Native Federation -->
+    <script type="importmap">
+    {
+        "imports": {
+            "formulario-widget": "http://localhost:4200/remoteEntry.js"
+        }
+    }
+    </script>
+
+    <!-- Cargar ES Module Shims para compatibilidad -->
+    <script async src="https://unpkg.com/es-module-shims@1.5.12/dist/es-module-shims.js"></script>
+
+    <!-- Cargar el componente -->
+    <script type="module">
+        import('http://localhost:4200/remoteEntry.js').then(async (module) => {
+            // El Web Component se registra automáticamente al cargar el módulo
+            console.log('Formulario Web Component cargado exitosamente');
+        }).catch(error => {
+            console.error('Error cargando el Web Component:', error);
+        });
+    </script>
+
+    <script>
+        // Event listeners para el ejemplo 3
+        document.addEventListener('DOMContentLoaded', () => {
+            const formularioEvents = document.getElementById('formulario-events');
+            if (formularioEvents) {
+                formularioEvents.addEventListener('expandClicked', (event) => {
+                    alert('Expand clicked! Ver consola para detalles');
+                    console.log('Expand event received:', event.detail);
+                });
+                formularioEvents.addEventListener('closeClicked', (event) => {
+                    alert('Close clicked! Ver consola para detalles');
+                    console.log('Close event received:', event.detail);
+                });
+                formularioEvents.addEventListener('backClicked', (event) => {
+                    alert('Back clicked! Ver consola para detalles');
+                    console.log('Back event received:', event.detail);
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

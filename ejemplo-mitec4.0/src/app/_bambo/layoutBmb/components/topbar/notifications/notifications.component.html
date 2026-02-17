@@ -1,0 +1,6 @@
+@if (activeNotificationCard()) {
+<div id="userNotifications" class="user-notifications">
+    <bmb-notification-card [data]="data" [advertisements]="advertisement" (alertEvent)="openAdvertisement($event)"
+        (showAlertDetail)="alertDetail($event)" (closeAlertDetail)="closeAlertDetail($event)"></bmb-notification-card>
+</div>
+}

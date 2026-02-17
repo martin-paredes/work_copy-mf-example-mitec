@@ -1,0 +1,7 @@
+{
+    "quietDeps": true,
+    "silenceDeprecations": [
+        "import",
+        "global-builtin"
+    ]
+}

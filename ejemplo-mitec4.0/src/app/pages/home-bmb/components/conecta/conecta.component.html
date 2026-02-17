@@ -1,0 +1,8 @@
+<bmb-media-card [src]=" urlbase + new?.Imagen" alt="Fruits" width="clamp(200px, 100%, calc(50vw - 3rem))" ratio="1/1"
+    borderRadius="m" loading="lazy" [enableZoom]='false' [isBlurredBackdrop]='false' type="inline"
+    link="https://www.youtube.com/" target="_blank" [boxShadow]='false'>
+    <label style="font-size: 15px;">{{ new?.Titulo }}</label>
+    <label for="">
+        {{new.formatDate}}
+    </label>
+</bmb-media-card>

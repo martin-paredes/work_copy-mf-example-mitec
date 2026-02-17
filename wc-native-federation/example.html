@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Web Component Angular</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .example {
+            margin: 20px 0;
+            padding: 20px;
+            border: 2px dashed #ddd;
+            border-radius: 4px;
+        }
+        h1 {
+            color: #333;
+        }
+        h2 {
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Ejemplos de Web Component Angular</h1>
+        <p>Este archivo demuestra cómo usar tu web component Angular en cualquier página HTML.</p>
+        
+        <div class="example">
+            <h2>Ejemplo 1: Web Component básico</h2>
+            <angular-app-element></angular-app-element>
+        </div>
+        
+        <div class="example">
+            <h2>Ejemplo 2: Con propiedades personalizadas</h2>
+            <angular-app-element 
+                title="Mi Aplicación" 
+                subtitle="Componente reutilizable creado con Angular Elements">
+            </angular-app-element>
+        </div>
+        
+        <div class="example">
+            <h2>Ejemplo 3: Otro conjunto de propiedades</h2>
+            <angular-app-element 
+                title="Dashboard" 
+                subtitle="Sistema de administración modular">
+            </angular-app-element>
+        </div>
+        
+        <h2>📝 Instrucciones de uso:</h2>
+        <ol>
+            <li>Construye tu proyecto Angular: <code>npm run build</code></li>
+            <li>Copia los archivos generados en <code>dist/</code> a tu servidor web</li>
+            <li>Incluye los scripts principales en tu HTML</li>
+            <li>Usa el tag <code>&lt;angular-app-element&gt;</code> donde necesites el componente</li>
+        </ol>
+        
+        <h2>🔧 Propiedades disponibles:</h2>
+        <ul>
+            <li><code>title</code> - Título principal del componente</li>
+            <li><code>subtitle</code> - Subtítulo o descripción</li>
+        </ul>
+    </div>
+    
+    <!-- Aquí irían los scripts del build de Angular -->
+    <!-- 
+    <script src="dist/native-federation/polyfills.js"></script>
+    <script src="dist/native-federation/main.js"></script>
+    -->
+    
+    <script>
+        // Ejemplo de cómo interactuar con el web component via JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🚀 Web Components cargados y listos para usar');
+            
+            // Puedes crear elementos dinámicamente
+            setTimeout(() => {
+                const newElement = document.createElement('angular-app-element');
+                newElement.setAttribute('title', 'Componente Dinámico');
+                newElement.setAttribute('subtitle', 'Creado via JavaScript');
+                
+                const container = document.createElement('div');
+                container.className = 'example';
+                container.innerHTML = '<h2>Ejemplo 4: Creado dinámicamente</h2>';
+                container.appendChild(newElement);
+                
+                document.querySelector('.container').appendChild(container);
+            }, 2000);
+        });
+    </script>
+</body>
+</html>

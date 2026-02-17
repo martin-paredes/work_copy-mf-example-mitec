@@ -1,0 +1,16 @@
+<div style="padding: 120px;">
+    <p>Este es un microfrontend con native federation usando webComponent</p>
+    <p>Angular 19.2</p>
+    <bmb-home-card leftIcon="chevron_left" icon="account_balance_wallet" bgIconAppearance="green-light"
+        [title]="'Prueba bambo'" [dataLocalNav]='[]' [actionHeaders]='[]' [showRightButton]='true'
+        (onExpandClick)='returnToHome.emit()' (onClose)='onClose($event)' (onBack)='onBack($event)'>
+
+        esto es el home
+        <a routerLink="naFe-wc1">formulario 1</a>
+        <a routerLink="naFe-wc1/f2">formulario 2</a>
+
+        <!-- routing de la aplicacion -->
+        <router-outlet></router-outlet>
+
+    </bmb-home-card>
+</div>

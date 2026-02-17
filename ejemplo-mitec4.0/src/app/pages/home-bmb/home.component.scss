@@ -1,0 +1,27 @@
+.main-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: calc(100dvh - 64px);
+}
+
+.layout-dot-paginator {
+    width: 90%;
+    margin-left: 10%;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.bmb_multi-dot-paginator-item {
+    height: 100%;
+}
+.bmb_margin-m {
+    margin: 0px !important;
+}
+
+@media (max-width: 450px) {
+    .layout-dot-paginator {
+        width: 96%;
+        margin-left: 0;
+    }
+}

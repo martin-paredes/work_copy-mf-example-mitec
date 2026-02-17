@@ -1,0 +1,22 @@
+// Estilos Encabezado Component
+.toolbar-exatec {
+    height: 70px!important;
+    padding-left: 13px!important;
+}
+.encabezado-titulo {
+    margin: 0 0 0 15px;
+}
+.encabezado-descripcion {
+    margin: 0 0 0 15px;
+}
+.encabezado-w {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.innerEgresado {
+    h1,h2,h3,h4,h5,h6,p,span,div{
+        color: black !important;
+    }
+    
+}

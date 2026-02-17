@@ -1,0 +1,53 @@
+body {
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        color: var(--general_contrasts-100) !important;
+    }
+
+    .bmb_top-bar-user-section .bmb_user-summary_content-wrapper-title {
+        color: currentColor !important;
+    }
+}
+
+.bmb_container-button-wrapper>.bmb_check-external-link-button>.bmb_check-external-link-button-element h2 {
+    color: var(--general_contrasts-100);
+}
+
+.main-container {
+    padding-top: 3rem;
+    width: 80%;
+    margin-left: 10%;
+}
+
+@media (max-width: 450px) {
+    .main-container {
+        width: 100%;
+        padding: 10px;
+        margin: 0;
+    }
+}
+
+//Reportatec BMB styles
+.active .bmb_container-button-square.bmb_container-button-wrapper>.bmb_check-external-link-button>.bmb_check-external-link-button-element {
+    background-color: #4599ec;
+
+}
+
+.bmb_container-button-square.bmb_container-button-wrapper>.bmb_check-external-link-button>.bmb_check-external-link-button-element:hover {
+    background-color: #4599ec !important;
+
+}
+
+.bmb_alert-center-form h4 {
+    color: var(--general_contrasts-100) !important;
+}
+
+
+.bmb_multi-dot-paginator-dot-active:after {
+    box-sizing: content-box;
+}

@@ -1,0 +1,45 @@
+<div style="position: relative;">
+  <bmb-top-bar (helpButtonClick)="clickTecservices()" (alertButtonClick)="alertCLick()"
+    (roleButtonClick)="changeProfile()" (userProfileClick)="profileImageClick($event)" [showRoleButton]="true"
+    [lang]="'es'" [mitec]="true" [appName]="'Mitec'" [userInformation]="UserInformation()">
+  </bmb-top-bar>
+
+  <app-profile-collaborator [(activeProfile)]="activeProfile"></app-profile-collaborator>
+
+  <app-notifications [(activeNotificationCard)]="activeNotificationCard"></app-notifications>
+
+
+  @if(activeRoleProfile()){
+  <!-- Instruction to users: This html is used for internal Storybook logic and should not be copied -->
+  <div class="user-profiles" id="userProfiles">
+    <!-- Example of how you can use this component. -->
+    <bmb-action-menu icon="compare_arrows" bgIconAppearance="purple-primary" title="Seleccione la audiencia" subtitle=""
+      [showHeader]="true" [isAList]="true">
+
+      <ng-template>
+        <div style="display: flex; flex-direction: row;align-items: center;">
+          <!-- Example of content. The content can be a bamboo component or html. -->
+          <bmb-radial [checked]="false" [disabled]="false" [value]="'hola'" [name]="''" [labelPosition]="'after'"
+            [ariaDescribedby]="''" [ariaLabel]="''" [ariaLabelledby]="''" [required]="false" [inputId]="'radio1'"
+            (change)="change($event)" (onKeyDown)="onKeyDown($event)"></bmb-radial>
+
+          <bmb-item style="flex-grow: 1;" icon="smartphone" label="Colaborador"
+            supportText="<span class='inactivo'>Activo</span>" [iconSize]="26" />
+
+          <bmb-icon [icon]="'home'" [isFill]="true" [fontWeight]="'400'" [size]="24"
+            [alt]="'Default alt text for image'" [dotNotification]="0"></bmb-icon>
+        </div>
+      </ng-template>
+
+    </bmb-action-menu>
+  </div>
+  }
+
+  <app-tec-services [(activeTecServices)]="activeTecServices"></app-tec-services>
+  <!-- <app-help-tecservices-inner></app-help-tecservices-inner> -->
+
+
+</div>
+
+
+<bmb-theme [showControls]="false" [leftText]="''" [rightText]="''"></bmb-theme>

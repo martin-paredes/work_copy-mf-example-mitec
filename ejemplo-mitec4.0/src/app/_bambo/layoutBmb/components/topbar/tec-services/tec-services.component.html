@@ -1,0 +1,11 @@
+@if(activeTecServices()){
+<div class="user-tecservices" id="TecServices">
+    <bmb-action-menu icon="help" bgIconAppearance="blue-primary" title="Ayuda TECservices" [showHeader]='true'>
+        @for (item of tecservices(); track $index) {
+        <ng-template>
+            <bmb-item [label]="item.Title" [icon]="item.icono" valueLink="tel:52 81 8358 2000" />
+        </ng-template>
+        }
+    </bmb-action-menu>
+</div>
+}
